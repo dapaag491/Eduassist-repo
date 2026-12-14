@@ -1,13 +1,13 @@
 # 📚 What to teach a 5-year-old (Holistic Development)
 
 > **Summary:** A holistic 1st‑grade learning roadmap covering academic foundations, social-emotional growth, practical independence, physical development, and subject-specific competencies in science, social studies, moral science, and extracurricular enrichment.
-> **Status:** Finalized | **Progress:** 0/8 Modules (0%) | **Last Updated:** 2026-09-16
+> **Status:** Finalized | **Progress:** 4/8 Modules (50%) | **Last Updated:** 2026-12-14
 
 ---
 
 ## 🔹 Module 1: Social and Emotional Learning (SEL)
 - **ID:** `node-1`
-- **Progress:** [ ] Completed
+- **Progress:** [x] Completed (Completed: 2026-09-17)
 
 **Description:**
 Teaching your child how to identify emotions, regulate big feelings, develop empathy, and navigate social play (sharing, taking turns).
@@ -62,7 +62,7 @@ Teaching your child how to identify emotions, regulate big feelings, develop emp
 
 ## 🔹 Module 2: Foundational Academics: Literacy & Numeracy
 - **ID:** `node-2`
-- **Progress:** [ ] Completed
+- **Progress:** [x] Completed (Completed: 2026-09-17)
 
 **Description:**
 Building the building blocks of reading, writing, and math through play, curiosity, and environmental exposure rather than strict drills.
@@ -104,7 +104,7 @@ Building the building blocks of reading, writing, and math through play, curiosi
 
 ## 🔹 Module 3: Practical Life Skills & Independence
 - **ID:** `node-6`
-- **Progress:** [ ] Completed
+- **Progress:** [x] Completed (Completed: 2026-09-17)
 
 **Description:**
 Encouraging responsibility through routines like organizing school materials, completing simple chores, managing personal hygiene, following multi-step instructions, and building executive functioning skills.
@@ -146,7 +146,7 @@ Encouraging responsibility through routines like organizing school materials, co
 
 ## 🔹 Module 4: Physical Development: Gross & Fine Motor Skills
 - **ID:** `node-4`
-- **Progress:** [ ] Completed
+- **Progress:** [x] Completed (Completed: 2026-09-17)
 
 **Description:**
 Developing the physical strength, coordination, and dexterity required for everything from climbing and jumping to writing and cutting.
@@ -386,7 +386,9 @@ Exploring interests through art, music, dance, sports, puzzles, STEM kits, build
             "description": "Work with your 5-year-old to create a 'calm down corner'. Have them pick 3-4 items (e.g., a squishy ball, a favorite book, a pinwheel for deep breathing) that they can use when they feel overwhelmed.",
             "group": "Regulation Setup"
           }
-        ]
+        ],
+        "completed": true,
+        "completedAt": 1789614820278
       },
       {
         "id": "node-2",
@@ -456,7 +458,9 @@ Exploring interests through art, music, dance, sports, puzzles, STEM kits, build
             "description": "Go for a walk and look for letters your child knows on stop signs, license plates, or store logos. 'Can you find the letter S? What sound does it make?'",
             "group": "Literacy in Daily Life"
           }
-        ]
+        ],
+        "completed": true,
+        "completedAt": 1789615021165
       },
       {
         "id": "node-6",
@@ -526,7 +530,9 @@ Exploring interests through art, music, dance, sports, puzzles, STEM kits, build
             "description": "Organize a low drawer in the fridge or pantry with pre-portioned, healthy snacks. Teach the child the rule that they can choose one snack a day independently without asking.",
             "group": "Environment Setup"
           }
-        ]
+        ],
+        "completed": true,
+        "completedAt": 1789615046797
       },
       {
         "id": "node-4",
@@ -582,7 +588,9 @@ Exploring interests through art, music, dance, sports, puzzles, STEM kits, build
             "description": "Build an obstacle course requiring them to balance on a line of tape, crawl under a table, hop on one foot between pillows, and throw a rolled-up sock into a laundry basket.",
             "group": "Gross Motor"
           }
-        ]
+        ],
+        "completed": true,
+        "completedAt": 1789615068388
       },
       {
         "id": "node-5",
@@ -749,10 +757,10 @@ Exploring interests through art, music, dance, sports, puzzles, STEM kits, build
     ],
     "topic": "What to teach a 5-year-old (Holistic Development)",
     "isFinalized": true,
-    "lastUsedAt": 1789588624192,
-    "lastSyncedAt": 1789262032998,
-    "lastSyncedSha": "449869edead892f2e3b184d27120f693f9a836dd",
-    "lastModifiedAt": 1789266029846
+    "lastUsedAt": 1797219201710,
+    "lastSyncedAt": 1789588625486,
+    "lastSyncedSha": "537852509895c9095ce4ee073195340184f8ac42",
+    "lastModifiedAt": 1789615068388
   }
 }
 EDU_ASSIST_METADATA_END -->
