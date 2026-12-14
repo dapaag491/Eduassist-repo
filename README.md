@@ -6,13 +6,13 @@
 
 | Metric | Count |
 | :--- | :--- |
-| 📚 **Total Courses** | **42** |
-| 🧩 **Total Modules** | **561** |
-| ✅ **Completed Modules** | **10** (2%) |
-| 💡 **Total Flashcards** | **264** |
-| ✏️ **Practice Tasks** | **312** |
-| ❓ **Checkpoint Quizzes** | **188** |
-| 🕒 **Last Synced** | *2026-09-17* |
+| 📚 **Total Courses** | **43** |
+| 🧩 **Total Modules** | **580** |
+| ✅ **Completed Modules** | **14** (2%) |
+| 💡 **Total Flashcards** | **256** |
+| ✏️ **Practice Tasks** | **310** |
+| ❓ **Checkpoint Quizzes** | **193** |
+| 🕒 **Last Synced** | *2026-12-14* |
 
 ---
 
@@ -47,21 +47,22 @@
 | **Sql server Management** | 0/10 | ⚪ Not Started | [📖 Open Course](courses/Sql_server_Management.md) |
 | **AI for genomics & Medicine** | 0/16 | ⚪ Not Started | [📖 Open Course](courses/AI_for_genomics_and_Medicine.md) |
 | **Multi-Agent Reinforcement Learning (MARL) and communication and alliance** | 0/15 | ⚪ Not Started | [📖 Open Course](courses/Multi_Agent_Reinforcement_Learning_(MARL)_and_communication_and_alliance.md) |
-| **Hedge fund how they trade** | 0/15 | ⚪ Not Started | [📖 Open Course](courses/Hedge_fund_how_they_trade.md) |
-| **Fundamental stock analysis** | 0/12 | ⚪ Not Started | [📖 Open Course](courses/Fundamental_stock_analysis.md) |
-| **Javascript patterns and advanced** | 0/15 | ⚪ Not Started | [📖 Open Course](courses/Javascript_patterns_and_advanced.md) |
-| **Pytorch** | 0/12 | ⚪ Not Started | [📖 Open Course](courses/Pytorch.md) |
 | **APK decompile and Mod red team** | 0/20 | ⚪ Not Started | [📖 Open Course](courses/APK_decompile_and_Mod_red_team.md) |
 | **Software Cracking Red Team** | 0/9 | ⚪ Not Started | [📖 Open Course](courses/Software_Cracking_Red_Team.md) |
 | **Cheat Engine Red Team Training** | 0/15 | ⚪ Not Started | [📖 Open Course](courses/Cheat_Engine_Red_Team_Training.md) |
 | **Instructional Design and Cognitive Theory of Multimedia Learning** | 0/10 | ⚪ Not Started | [📖 Open Course](courses/Instructional_Design_and_Cognitive_Theory_of_Multimedia_Learning.md) |
-| **What to teach a 5-year-old (Holistic Development)** | 0/8 | ⚪ Not Started | [📖 Open Course](courses/What_to_teach_a_5_year_old_(Holistic_Development).md) |
+| **Hedge fund how they trade** | 0/15 | ⚪ Not Started | [📖 Open Course](courses/Hedge_fund_how_they_trade.md) |
+| **Fundamental stock analysis** | 0/12 | ⚪ Not Started | [📖 Open Course](courses/Fundamental_stock_analysis.md) |
+| **Javascript patterns and advanced** | 0/15 | ⚪ Not Started | [📖 Open Course](courses/Javascript_patterns_and_advanced.md) |
+| **Pytorch** | 0/12 | ⚪ Not Started | [📖 Open Course](courses/Pytorch.md) |
+| **What to teach a 5-year-old (Holistic Development)** | 4/8 | 🟡 In Progress (50%) | [📖 Open Course](courses/What_to_teach_a_5_year_old_(Holistic_Development).md) |
 | **Deep Reinforcement Learning** | 0/15 | ⚪ Not Started | [📖 Open Course](courses/Deep_Reinforcement_Learning.md) |
 | **An Introduction to Computational Systems Biology** | 0/12 | ⚪ Not Started | [📖 Open Course](courses/An_Introduction_to_Computational_Systems_Biology.md) |
 | **Genomics genetics and evolution** | 0/22 | ⚪ Not Started | [📖 Open Course](courses/Genomics_genetics_and_evolution.md) |
 | **Chess play** | 0/18 | ⚪ Not Started | [📖 Open Course](courses/Chess_play.md) |
 | **NanoGPT Explained** | 0/13 | ⚪ Not Started | [📖 Open Course](courses/NanoGPT_Explained.md) |
 | **Research that can be done with a computer** | 0/18 | ⚪ Not Started | [📖 Open Course](courses/Research_that_can_be_done_with_a_computer.md) |
+| **virotherapy** | 0/19 | ⚪ Not Started | [📖 Open Course](courses/virotherapy.md) |
 
 ---
 *Generated automatically by [Edu-Assist](https://github.com/dapaag491/Eduassist-repo).*
