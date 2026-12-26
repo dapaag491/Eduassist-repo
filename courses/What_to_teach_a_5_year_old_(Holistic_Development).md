@@ -1,7 +1,7 @@
 # 📚 What to teach a 5-year-old (Holistic Development)
 
 > **Summary:** A holistic 1st‑grade learning roadmap covering academic foundations, social-emotional growth, practical independence, physical development, and subject-specific competencies in science, social studies, moral science, and extracurricular enrichment.
-> **Status:** Finalized | **Progress:** 4/8 Modules (50%) | **Last Updated:** 2026-12-14
+> **Status:** Finalized | **Progress:** 4/8 Modules (50%) | **Last Updated:** 2026-12-26
 
 ---
 
@@ -187,6 +187,14 @@ Developing the physical strength, coordination, and dexterity required for every
 
 **Description:**
 Developing kindness, honesty, responsibility, respect, gratitude, fairness, and learning right vs. wrong through stories, role-play, and real-life scenarios.
+
+### 🔗 Resources
+- [How to Raise a Caring Child](https://www.pbs.org/parents/thrive/how-to-raise-a-caring-child) `[article]` - PBS KIDS for Parents guidance on teaching kindness by example and addressing the barriers that get in the way of kind choices, such as helping a child imagine another child's feelings.
+- [Teaching Children to Be Kind and Practice Compassion](https://www.pbs.org/parents/being-kind) `[article]` - PBS KIDS for Parents activities for practicing kindness and empathy through naming emotions, picture books about compassion, and Daniel Tiger and Arthur activities.
+- [Raising Includers: 5 Tips to Help Your Kids Be Kind and Compassionate](https://pbs.org/parents/thrive/raising-includers-5-tips-to-help-your-kids-be-kind-and-compassionate) `[article]` - Five practical ways to help children show empathy, include others, and notice and encourage acts of kindness at home, at school, and in the community.
+- [Storyline Online – Celebrated Actors Read Children's Books Aloud](https://www.storylineonline.net/) `[video]` - Free video read-alouds by well-known actors. The library includes stories suited to discussing values, such as The Giving Tree, Stone Soup, The Rainbow Fish, and The Three Questions.
+- [Social and Emotional Development (NAEYC)](https://www.naeyc.org/resources/topics/social-and-emotional-development) `[article]` - NAEYC's hub of research-based resources, classroom practices, and family strategies for social and emotional development in early childhood.
+- [Promoting Young Children's Social and Emotional Health](https://www.naeyc.org/resources/pubs/yc/mar2018/promoting-social-and-emotional-health) `[article]` - NAEYC article on the social-emotional skills young children build, including understanding others' emotions, showing empathy, and playing, negotiating, and compromising with others.
 
 ---
 
@@ -597,7 +605,44 @@ Exploring interests through art, music, dance, sports, puzzles, STEM kits, build
         "title": "Moral Science & Values",
         "description": "Developing kindness, honesty, responsibility, respect, gratitude, fairness, and learning right vs. wrong through stories, role-play, and real-life scenarios.",
         "estimatedTime": "1 hour (Theory) + Daily Reinforcement",
-        "resources": [],
+        "resources": [
+          {
+            "type": "article",
+            "title": "How to Raise a Caring Child",
+            "url": "https://www.pbs.org/parents/thrive/how-to-raise-a-caring-child",
+            "description": "PBS KIDS for Parents guidance on teaching kindness by example and addressing the barriers that get in the way of kind choices, such as helping a child imagine another child's feelings."
+          },
+          {
+            "type": "article",
+            "title": "Teaching Children to Be Kind and Practice Compassion",
+            "url": "https://www.pbs.org/parents/being-kind",
+            "description": "PBS KIDS for Parents activities for practicing kindness and empathy through naming emotions, picture books about compassion, and Daniel Tiger and Arthur activities."
+          },
+          {
+            "type": "article",
+            "title": "Raising Includers: 5 Tips to Help Your Kids Be Kind and Compassionate",
+            "url": "https://pbs.org/parents/thrive/raising-includers-5-tips-to-help-your-kids-be-kind-and-compassionate",
+            "description": "Five practical ways to help children show empathy, include others, and notice and encourage acts of kindness at home, at school, and in the community."
+          },
+          {
+            "type": "video",
+            "title": "Storyline Online – Celebrated Actors Read Children's Books Aloud",
+            "url": "https://www.storylineonline.net/",
+            "description": "Free video read-alouds by well-known actors. The library includes stories suited to discussing values, such as The Giving Tree, Stone Soup, The Rainbow Fish, and The Three Questions."
+          },
+          {
+            "type": "article",
+            "title": "Social and Emotional Development (NAEYC)",
+            "url": "https://www.naeyc.org/resources/topics/social-and-emotional-development",
+            "description": "NAEYC's hub of research-based resources, classroom practices, and family strategies for social and emotional development in early childhood."
+          },
+          {
+            "type": "article",
+            "title": "Promoting Young Children's Social and Emotional Health",
+            "url": "https://www.naeyc.org/resources/pubs/yc/mar2018/promoting-social-and-emotional-health",
+            "description": "NAEYC article on the social-emotional skills young children build, including understanding others' emotions, showing empathy, and playing, negotiating, and compromising with others."
+          }
+        ],
         "flashcards": [],
         "researchPapers": [],
         "books": [],
@@ -757,10 +802,10 @@ Exploring interests through art, music, dance, sports, puzzles, STEM kits, build
     ],
     "topic": "What to teach a 5-year-old (Holistic Development)",
     "isFinalized": true,
-    "lastUsedAt": 1797219201710,
-    "lastSyncedAt": 1789588625486,
-    "lastSyncedSha": "537852509895c9095ce4ee073195340184f8ac42",
-    "lastModifiedAt": 1789615068388
+    "lastUsedAt": 1798282201272,
+    "lastSyncedAt": 1797219203509,
+    "lastSyncedSha": "a754b3a0c281d6eec67f3c2494e4a3f948e8c704",
+    "lastModifiedAt": 1797219391176
   }
 }
 EDU_ASSIST_METADATA_END -->
