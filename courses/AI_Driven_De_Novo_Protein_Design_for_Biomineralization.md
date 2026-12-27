@@ -1,7 +1,7 @@
 # 📚 AI-Driven De Novo Protein Design for Biomineralization
 
 > **Summary:** A combined learning path that merges a self-paced 26-node roadmap with a 16-week course syllabus (about 10-12 hours/week). It runs from chemistry, coding, and machine learning prerequisites through biomineralization biology, protein structure, generative design (RFdiffusion, ProteinMPNN, LigandMPNN), all-atom validation (AlphaFold 3, Boltz-2, Chai-1), case studies, and experimental validation. It finishes with a four-week capstone design campaign, ethics, assessment, and resources. The course module nodes mark the syllabus checkpoints within the roadmap progression.
-> **Status:** Finalized | **Progress:** 0/39 Modules (0%) | **Last Updated:** 2026-12-26
+> **Status:** Finalized | **Progress:** 0/39 Modules (0%) | **Last Updated:** 2026-12-27
 
 ---
 
@@ -878,8 +878,10 @@ Links to key papers, tutorial videos, code repositories, and community forums fo
     ],
     "topic": "AI-Driven De Novo Protein Design for Biomineralization",
     "lastModifiedAt": 1798293168873,
-    "lastUsedAt": 1798300631714,
-    "isFinalized": true
+    "lastUsedAt": 1798391035910,
+    "isFinalized": true,
+    "lastSyncedAt": 1798308031802,
+    "lastSyncedSha": "8d347332802ea933a6292b44e852dbcfb303b207"
   }
 }
 EDU_ASSIST_METADATA_END -->
